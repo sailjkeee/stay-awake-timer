@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stay Awake Timer — Keep your Mac awake</title>
+<meta name="description" content="Set a timer to keep your Mac awake during a download, an export, or a long build. See the countdown in the menu bar. Free and open source.">
+<meta name="theme-color" content="#08163d">
+<meta property="og:title" content="Stay Awake Timer">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Set a timer to keep your Mac awake during a download, an export, or a long build. See the countdown in the menu bar. Free and open source.">
+<meta property="og:url" content="https://sailjkeee.github.io/stay-awake-timer/">
+<meta property="og:image" content="https://sailjkeee.github.io/stay-awake-timer/icon.png">
+<link rel="alternate" hreflang="en" href="https://sailjkeee.github.io/stay-awake-timer/">
+<link rel="alternate" hreflang="ru" href="https://sailjkeee.github.io/stay-awake-timer/ru.html">
+<link rel="canonical" href="https://sailjkeee.github.io/stay-awake-timer/">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hero">
+<header class="shell">
+  <div class="identity"><img width="54" height="54" src="icon.png" alt="">Stay Awake Timer</div>
+  <nav>
+    <a class="source" href="https://github.com/sailjkeee/stay-awake-timer" aria-label="GitHub">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M14 3l-4 18"/></svg><span>GitHub</span>
+    </a>
+    <a class="lang" href="ru.html" hreflang="ru" lang="ru">Русский</a>
+  </nav>
+</header>
+<div class="stage shell">
+  <div>
+    <h1>Keep your<br>Mac awake.</h1>
+    <p class="lead">Set a timer for a download, an export, or a long build. Watch the countdown in your menu bar. When it ends, your Mac can sleep again.</p>
+    <div class="actions">
+      <a class="download" href="https://github.com/sailjkeee/stay-awake-timer/releases/latest/download/Stay-Awake-Timer-macOS.dmg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Mac</a>
+      <a href="#install" class="installLink">How to install<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg></a>
+    </div>
+    <p class="os">Free DMG for macOS 14+ on Apple silicon and Intel</p>
+  </div>
+  <fieldset class="preview">
+    <legend>App screenshots</legend>
+    <input id="ready" type="radio" name="shot" checked>
+    <label for="ready">Set timer</label>
+    <input id="running" type="radio" name="shot">
+    <label for="running">Countdown</label>
+    <div class="frame">
+      <img class="ready" src="ready-en.png" width="324" height="332" alt="Choose 15 or 30 minutes, 1 or 2 hours, or enter your own duration.">
+      <img class="running" src="running-en.png" width="324" height="291" alt="Active 30-minute timer with a progress bar, end time and Stop button.">
+    </div>
+  </fieldset>
+</div>
+</div>
+<main class="details shell">
+<section id="install">
+ <h2>Get started</h2>
+ <ol>
+  <li>Open the <a href="https://github.com/sailjkeee/stay-awake-timer/releases/latest/download/Stay-Awake-Timer-macOS.dmg">downloaded DMG</a> and drag Stay Awake Timer to Applications.</li>
+  <li>Open the app from Applications. Look for the stopwatch in the menu bar at the top of your screen.</li>
+  <li>Click the stopwatch, choose a preset or enter hours and minutes, then press Return.</li>
+ </ol>
+ <p class="note">The DMG contains an ad hoc signed app that Apple has not notarized. macOS may block the first launch. Review <a href="https://support.apple.com/en-us/102445">Apple’s guidance</a> before opening it.</p>
+</section>
+<section>
+ <h2>Common questions</h2>
+ <details><summary>Will my screen stay on?</summary><p>The display can turn off as usual. While the timer runs, your Mac stays awake even when you step away from the keyboard.</p></details>
+ <details><summary>Can I close the lid?</summary><p>Leave your MacBook open for the timer to work. Closing the lid or choosing Sleep still works the way it normally does.</p></details>
+ <details><summary>How do I stop the timer early?</summary><p>Click the stopwatch in the menu bar and choose Stop. Your usual sleep settings apply immediately.</p></details>
+ <details><summary>Does it use caffeinate?</summary><p>No. The app uses macOS IOKit directly to pause idle sleep for a set time. It leaves your power settings alone. <a href="https://github.com/sailjkeee/stay-awake-timer/blob/main/Sources/AwakeTimer.swift">See the Swift code</a>.</p></details>
+ <details><summary>What data does the app collect?</summary><p>None. The app runs entirely on your Mac without an account, analytics, or a network connection.</p></details>
+</section>
+</main>
+<footer class="shell">
+ <span>Stay Awake Timer by Sergei Zlobich</span>
+ <div><a href="https://github.com/sailjkeee/stay-awake-timer">Source code</a><a href="https://github.com/sailjkeee/stay-awake-timer/releases/latest">Release notes</a><a href="https://github.com/sailjkeee/stay-awake-timer/issues">Report an issue</a><a href="https://github.com/sailjkeee/stay-awake-timer/blob/main/LICENSE">Apache 2.0</a></div>
+</footer>
+</body>
+</html>
