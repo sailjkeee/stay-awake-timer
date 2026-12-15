@@ -41,3 +41,7 @@ On a Mac with the Xcode Command Line Tools installed, run the following from the
 The checks exercise duration parsing, the menu bar countdown, early cancellation, and automatic release of the sleep assertion. The app is written to **build/Stay Awake Timer.app**. To run the checks, build both architectures, and create the disk image in one step, run **./package.sh**.
 
 [Report an issue](https://github.com/sailjkeee/stay-awake-timer/issues)
+
+## License
+
+Stay Awake Timer is available under the [Apache License 2.0](LICENSE).
